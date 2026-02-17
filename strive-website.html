@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            font-family: "Nunito", sans-serif, ;
+            margin: 0px;
+            overflow-x: hidden;
+        }
+
+        * {
+            transition: 0.5s ease;
+        }
+
+        #main {
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            background-color: #af98982f;
+            z-index: 100;
+            margin: 0px;
+            position: fixed;
+            top: 0px;
+            backdrop-filter: blur(60px);
+
+        }
+
+        #ul {
+            display: flex;
+            list-style: none;
+            vertical-align: middle;
+            position: relative;
+
+        }
+
+        .li {
+            padding: 1.2em;
+            color: #fafdff5a;
+            font-size: 17px;
+            box-sizing: border-box;
+            margin: 0px;
+            font-weight: 500;
+
+        }
+
+        .li:hover {
+            border: 2px solid #ea7c00;
+            border-top: 0px;
+            border-left: 0px;
+            border-right: 0px;
+            transition: 2s;
+
+        }
+
+        #d1 {
+            width: 25%;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #d2 {
+            width: 75%;
+            box-sizing: border-box;
+        }
+
+        #d3 {
+            width: 25%;
+            box-sizing: border-box;
+            display: flex;
+            align-items: left;
+            justify-content: center;
+        }
+
+        #btn1 {
+            background-color: #ea7c00;
+            color: white;
+            padding: 1em;
+            border: 0px;
+            border-radius: 0.6em;
+            width: 8.5em;
+        }
+
+        #h1 {
+            color: white;
+            font-size: 34px;
+        }
+
+        span {
+            color: #ea7c00;
+        }
+
+        #btn2 {
+
+            color: white;
+            border: 0px;
+        }
+
+        #bt {
+            color: white;
+            border: 0px;
+            background-color: #021a38;
+        }
+
+        #drop {
+            height: 220px;
+            width: 200px;
+            background-color: white;
+            position: absolute;
+            left: -5px;
+            top: 68px;
+            border-radius: 0.4em;
+            display: none;
+        }
+
+        #drop ul {
+            color: black;
+            list-style: none;
+            padding: 10px;
+            margin-left: 19px;
+            margin-top: 0px;
+        }
+
+        #drop ul li {
+            padding: 7px;
+        }
+
+        #dp {
+            position: relative;
+        }
+
+        #dp:hover #drop {
+            display: block;
+        }
+
+        #f {
+            width: 200px;
+            height: 30px;
+            border: 2px solid #208bf4;
+            position: absolute;
+            top: 100px;
+            left: 80px;
+            color: #208bf4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        #h1a {
+            font-size: 2.5rem;
+            color: white;
+            font-style: 700;
+            position: absolute;
+            top: 100px;
+            left: 75px;
+            padding: 10px;
+            padding-left: 0px;
+            width: 50%;
+
+        }
+
+        #div1 {
+            display: flex;
+            width: 50%;
+            flex-direction: column;
+            position: relative;
+            /* border: 1px solid white; */
+            height: 600px;
+            align-items: center;
+            /* justify-content: center; */
+            text-align: left;
+            box-sizing: border-box;
+            color: white;
+        }
+
+        #p1 {
+            position: absolute;
+            top: 250px;
+            text-align: left;
+            left: 75px;
+            margin-top: 0px;
+            margin-left: 0px;
+            /* padding: 10px; */
+
+        }
+
+        #div2 {
+            display: flex;
+            width: 50%;
+            box-sizing: border-box;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #div2 img {
+            width: 60%;
+            height: 60%;
+        }
+
+        #main2 {
+            display: flex;
+        }
+
+        #button {
+            display: flex;
+            position: absolute;
+            top: 350px;
+            left: 75px;
+        }
+
+        #button button {
+            width: 150px;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 15px;
+
+        }
+
+        #btn3 {
+            background-color: #0d6efd;
+            box-shadow: #0d6efd 3px 5px 0px;
+            border: 0px;
+        }
+
+        #btn4 {
+            background-color: #0c162300;
+            color: white;
+            position: relative;
+            left: 15px;
+
+        }
+
+        #btn3:hover {
+            transition: 0.8s ease;
+            transform: translate(2px, -2px);
+        }
+
+        #body {
+            background-image: url(background-image.jpeg);
+            height: 700px;
+            width: 100%;
+            position: relative;
+            top: 0px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+        }
+
+        #body h1 {
+            font-size: 56px;
+            font-weight: 700;
+            width: 700px;
+            text-align: center;
+            position: relative;
+            top: -30px;
+        }
+
+        #body #hr1 {
+            height: 4px;
+            width: 80px;
+            background-color: #ea7c00;
+            border: 0px;
+            position: relative;
+            top: -50px;
+            /* margin-top: 0px; */
+            margin-bottom: 0px;
+        }
+
+        #body p {
+            width: 735px;
+            font-size: 18px;
+            margin-top: 0px;
+            /* word-spacing: 2px; */
+            text-align: center;
+            font-weight: 400;
+            position: relative;
+            top: -10px;
+        }
+
+        #body #g {
+            width: 170px;
+            padding: 12px 40px;
+            background-color: #ea7c00;
+            border: 0px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            margin: 10px;
+            transition: 0.5s;
+            color: white;
+        }
+
+        #body #g:hover {
+            background-color: rgb(46, 44, 44);
+            color: #ea7c00;
+        }
+
+        #body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.50);
+            z-index: 0;
+        }
+
+        #body * {
+            position: relative;
+            z-index: 1;
+        }
+
+        #about {
+            display: flex;
+            position: relative;
+            top: 50px;
+            width: 100%;
+            height: 700px;
+            box-sizing: border-box;
+            overflow: hidden;
+
+        }
+
+
+        #hr {
+            width: 120px;
+            height: 1px;
+            position: relative;
+            left: -430px;
+            top: -30px;
+            background-color: #ea7c00;
+
+        }
+
+        #ab {
+            font-size: 24px;
+            position: relative;
+            left: 100px;
+            font-size: 700;
+        }
+
+        #p1 {
+            position: relative;
+            top: -25px;
+            left: 101px;
+            color: #007aff;
+            opacity: 0.9;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        #img {
+            width: 80%;
+            height: 600px;
+            border-radius: 20px;
+        }
+
+        #imgdiv {
+            width: 50%;
+            /* height: 200px; */
+            box-sizing: border-box;
+            position: relative;
+            padding-left: 90px;
+            /* left: 80px; */
+            /* overflow: hidden; */
+
+        }
+
+        #content {
+            width: 50%;
+            box-sizing: border-box;
+
+            left: 150px;
+            color: black;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            left: -50px;
+
+        }
+
+        #content h1 {
+            font-size: 3.5rem;
+
+        }
+
+        #content p {
+            font-size: 1.25rem;
+            font-weight: 300;
+            margin-top: -15px;
+        }
+
+        #fdiv {
+            height: 90px;
+            color: white;
+            width: 150px;
+            background-color: #ea7c00;
+            position: absolute;
+            top: 30px;
+            left: 430px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            box-sizing: border-box;
+            border-top-left-radius: 15px;
+            border-bottom-left-radius: 15px;
+
+        }
+
+        #fdiv p {
+            margin-top: 0px;
+        }
+
+        #fdiv h1 {
+            margin-bottom: 0px;
+        }
+
+        #y {
+            height: 150px;
+            width: 150px;
+            background-color: white;
+            border-radius: 15px;
+            position: absolute;
+            bottom: 100px;
+            left: 90px;
+            color: #ea7c00;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            box-shadow: rgb(0, 0, 0) 5px 5px 15px;
+        }
+
+        a {
+            color: rgba(255, 255, 255, 0.735);
+            text-decoration: none;
+
+        }
+
+        a:hover {
+            color: white;
+            transition: 0.5s;
+        }
+
+        #scrolldiv {
+
+            height: 400px;
+
+            display: flex;
+            gap: 10rem;
+            overflow-x: auto;
+            padding: 100px;
+            padding-top: 0px;
+            box-sizing: border-box;
+        }
+
+        #scrolldiv::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scroll {
+
+            width: 300px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            padding: 40px;
+            padding-right: 70px;
+            padding-left: 50px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px 0px;
+            flex-shrink: 0px;
+        }
+
+
+        .scroll p {
+            margin-top: 0px;
+        }
+
+        .scroll:hover {
+            background-color: #ea7d00c7;
+            transition: 0.8s;
+            color: white;
+            box-shadow: #ea7d00c7 0px 0px 10px 0px;
+            transform: scale(1, 1.02);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main">
+        <div id="d1">
+            <h1 id="h1">Strive<span>.</span></h1>
+        </div>
+        <div id="d2">
+            <ul id="ul">
+                <li class="li"><a href="#body">Home</a></li>
+                <li class="li"><a href="#about">About</a></li>
+                <li class="li"><a href="">Services</a></li>
+                <li class="li"><a href="">Portfolio</a></li>
+                <li class="li"><a href="">Pricing</a></li>
+
+                <li class="li"><a href="">Blog</a></li>
+
+                <li class="li" id="dp"><a href="">Dropdown</a><i class="bi bi-chevron-down"></i>
+                    <div id="drop">
+                        <ul>
+                            <li>Drop drown 1</li>
+                            <li>Deep down <i class="bi bi-chevron-down"></i></li>
+                            <li>Drop Drown 2</li>
+                            <li>Drop Drown 3</li>
+                            <li>Drop Drown 4</li>
+                            <li>Drop Drown 5</li>
+
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="li"><a href="">Contact</a></li>
+            </ul>
+        </div>
+        <div id="d3">
+            <button id="btn1">Get Started</button>
+        </div>
+    </div>
+    <div id="body">
+        <h1>Building Trust, Driving Growth</h1>
+        <hr id="hr1">
+        <p>Present your business with confidence using a clean, flexible, and fully responsive template that helps you
+            connect with clients, attract opportunities, and strengthen your brand identity.</p>
+        <button id="g">Get Started</button>
+    </div>
+
+    <h1 id="ab">About</h1>
+    <hr id="hr">
+    <p id="p1">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+    <div id="about">
+        <div id="imgdiv">
+            <img src="https://bootstrapmade.com/content/demo/Strive/assets/img/about/about-portrait-2.webp" alt=""
+                id="img">
+            <div id="fdiv">
+                <h1>345+</h1>
+                <p>PROJECTS</p>
+            </div>
+            <div id="y">
+                <h1>12</h1>
+                <p>Years of experience</p>
+            </div>
+
+        </div>
+        <div id="content">
+            <h1 style="width: j;">Vestibulum Sagittis Lacinia Augue</h1>
+            <p>Nullam quis ante. Etiam sit amet orci eget eros faucibus tincidunt. Duis leo. Sed fringilla mauris sit
+                amet nibh. Donec sodales sagittis magna. Sed consequat, leo eget bibendum sodales</p>
+            <div style="display: flex; align-items: center; margin-bottom: 20px;">
+                <div><i class="bi bi-rocket-takeoff" style="font-size: 40px; padding-right: 20px; color: #df781f; "></i>
+                </div>
+                <div>
+                    <h4
+                        style="font-size: 1.25rem; margin: 0px; margin-bottom: 10px; font-weight: 700;margin-bottom: 20px;">
+                        Pellentesque
+                        Dapibus</h4>
+                    <p style="margin-bottom: 0px; color: #2c2b2bb3; font-size: 16px; width: 500px;">Aenean vulputate
+                        eleifend
+                        tellus. Aenean leo
+                        ligula, porttitor eu, consequat vitae, eleifend
+                        ac, enim.</p>
+                </div>
+
+            </div>
+            <div style="display: flex; align-items: center; margin-bottom: 20px;">
+                <div><i class="bi bi-globe" style="font-size: 40px; padding-right: 20px; color: #df781f; "></i>
+                </div>
+                <div>
+                    <h4
+                        style="font-size: 1.25rem; margin: 0px; margin-bottom: 10px; font-weight: 700;margin-bottom: 20px;">
+                        Suspendisse
+                        Pulvinar</h4>
+                    <p style="margin-bottom: 0px; color: #2c2b2bb3; font-size: 16px; width: 500px;">Maecenas tempus,
+                        tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem.</p>
+                </div>
+
+            </div>
+            <div style="display: flex; align-items: center;margin-bottom: 10px;">
+                <i class="bi bi-check-circle"
+                    style="font-size: 20px; margin: 0px;margin-right: 20px; color: #df781f; "></i>
+                <p style="margin-bottom: -10px; color: #2c2b2bb3; font-size: 16px; width: 500px; ">
+                    Phasellus viverra
+                    nulla ut metus varius laoreet quisque rutrum aenean.</p>
+            </div>
+            <div style="display: flex; align-items: center;margin-bottom: 25px;">
+                <i class="bi bi-check-circle"
+                    style="font-size: 20px; margin: 0px;margin-right: 20px; color: #df781f;"></i>
+                <p style="margin-bottom: -10px; color: #2c2b2bb3; font-size: 16px; width: 500px;">Etiam ultricies nisi
+                    vel augue curabitur ullamcorper ultricies nisi nam.</p>
+            </div>
+            <button
+                style="padding: 20px; width: 200px; background-color: #df781f; border: none;border-radius: 10px; font-size: 15px;color: white;letter-spacing: 2px;font-weight: 600; transition: 2s;margin-top: 15px;"><a
+                    href="#imgdiv" style="text-decoration: none; color: white;">LEARN
+                    MORE</a></button>
+        </div>
+    </div>
+    </div>
+
+    <div id="scrolldiv">
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+        <div class="scroll">
+            <h2>Financial Strategy Development
+            </h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
+                varius, at finibus massa condimentum.</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
