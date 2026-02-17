@@ -6,43 +6,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
     <style>
         body {
-            font-family: "Nunito", sans-serif, ;
+            font-family: Arial, Helvetica, sans-serif;
             margin: 0px;
             overflow-x: hidden;
+            /* background-color: black; */
+            background-color: whitesmoke;
+            /* background: linear-gradient(rgb(207, 130, 238), violet, rgb(198, 130, 238)); */
+
+
         }
 
         * {
-            transition: 0.5s ease;
+            transition: all 0.5s ease;
+            color: rgba(29, 29, 221, 0.89);
         }
 
         #main {
-            display: flex;
 
+            display: flex;
+            /* border: 1px solid; */
             justify-content: center;
             align-items: center;
             width: 100%;
-            background-color: #af98982f;
-            z-index: 100;
+            background-color: rgba(67, 64, 64, 0.844);
             margin: 0px;
             position: fixed;
+            box-sizing: border-box;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
             top: 0px;
-            backdrop-filter: blur(60px);
+            box-shadow: 0px 0px 5px 0px;
+            /* border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px; */
 
         }
 
         #ul {
             display: flex;
             list-style: none;
-            vertical-align: middle;
+            /* vertical-align: middle; */
             position: relative;
+            right: 0px;
+            /* margin-bottom: -4px; */
 
         }
 
         .li {
-            padding: 1.2em;
-            color: #fafdff5a;
+            padding: 1.3em;
+            color: #fafdff;
             font-size: 17px;
             box-sizing: border-box;
             margin: 0px;
@@ -51,617 +65,485 @@
         }
 
         .li:hover {
-            border: 2px solid #ea7c00;
-            border-top: 0px;
-            border-left: 0px;
-            border-right: 0px;
-            transition: 2s;
-
+            transition: 0.8s;
+            transform: translate(-2px, -2px);
+            /* border-bottom: 1px solid blueviolet; */
         }
 
         #d1 {
-            width: 25%;
+            width: 15%;
             box-sizing: border-box;
             display: flex;
             align-items: center;
             justify-content: center;
+            /* border: 1px solid; */
+
         }
 
         #d2 {
             width: 75%;
             box-sizing: border-box;
+            /* border: 1px solid; */
+            display: flex;
+            justify-content: right;
+
+
         }
 
         #d3 {
-            width: 25%;
+            width: 10%;
             box-sizing: border-box;
             display: flex;
-            align-items: left;
+            align-items: center;
             justify-content: center;
-        }
-
-        #btn1 {
-            background-color: #ea7c00;
-            color: white;
-            padding: 1em;
-            border: 0px;
-            border-radius: 0.6em;
-            width: 8.5em;
         }
 
         #h1 {
             color: white;
-            font-size: 34px;
+            text-align: left;
+            /* vertical-align: middle; */
         }
 
-        span {
-            color: #ea7c00;
-        }
-
-        #btn2 {
-
+        #btn1 {
+            font-size: 1.5em;
+            background-color: rgba(29, 29, 221, 0.89);
             color: white;
             border: 0px;
-        }
-
-        #bt {
-            color: white;
-            border: 0px;
-            background-color: #021a38;
-        }
-
-        #drop {
-            height: 220px;
-            width: 200px;
-            background-color: white;
-            position: absolute;
-            left: -5px;
-            top: 68px;
-            border-radius: 0.4em;
             display: none;
         }
 
-        #drop ul {
-            color: black;
-            list-style: none;
-            padding: 10px;
-            margin-left: 19px;
-            margin-top: 0px;
-        }
-
-        #drop ul li {
-            padding: 7px;
-        }
-
-        #dp {
-            position: relative;
-        }
-
-        #dp:hover #drop {
-            display: block;
-        }
-
-        #f {
-            width: 200px;
-            height: 30px;
-            border: 2px solid #208bf4;
-            position: absolute;
-            top: 100px;
-            left: 80px;
-            color: #208bf4;
+        #d4 {
+            width: 100%;
             display: flex;
-            justify-content: center;
             align-items: center;
-            border-radius: 15px;
-            font-size: 14px;
-            font-weight: 500;
-        }
-
-        #h1a {
-            font-size: 2.5rem;
-            color: white;
-            font-style: 700;
-            position: absolute;
-            top: 100px;
-            left: 75px;
-            padding: 10px;
-            padding-left: 0px;
-            width: 50%;
-
-        }
-
-        #div1 {
-            display: flex;
-            width: 50%;
+            justify-content: center;
+            /* border: 1px solid; */
             flex-direction: column;
             position: relative;
-            /* border: 1px solid white; */
-            height: 600px;
-            align-items: center;
-            /* justify-content: center; */
-            text-align: left;
+            height: 550px;
+            margin-top: 120px;
             box-sizing: border-box;
-            color: white;
+            /* background: radial-gradient(green,yellow); */
         }
 
-        #p1 {
-            position: absolute;
-            top: 250px;
-            text-align: left;
-            left: 75px;
-            margin-top: 0px;
-            margin-left: 0px;
+        #p {
+            font-size: 20px;
+            width: 600px;
             /* padding: 10px; */
-
-        }
-
-        #div2 {
-            display: flex;
-            width: 50%;
-            box-sizing: border-box;
-            justify-content: center;
-            align-items: center;
-        }
-
-        #div2 img {
-            width: 60%;
-            height: 60%;
-        }
-
-        #main2 {
-            display: flex;
-        }
-
-        #button {
-            display: flex;
-            position: absolute;
-            top: 350px;
-            left: 75px;
-        }
-
-        #button button {
-            width: 150px;
-            padding: 20px;
-            border-radius: 10px;
-            font-size: 15px;
-
-        }
-
-        #btn3 {
-            background-color: #0d6efd;
-            box-shadow: #0d6efd 3px 5px 0px;
-            border: 0px;
-        }
-
-        #btn4 {
-            background-color: #0c162300;
-            color: white;
+            margin: 0px;
+            text-align: left;
             position: relative;
-            left: 15px;
-
-        }
-
-        #btn3:hover {
-            transition: 0.8s ease;
-            transform: translate(2px, -2px);
-        }
-
-        #body {
-            background-image: url(background-image.jpeg);
-            height: 700px;
-            width: 100%;
-            position: relative;
-            top: 0px;
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-
-        }
-
-        #body h1 {
-            font-size: 56px;
-            font-weight: 700;
-            width: 700px;
-            text-align: center;
-            position: relative;
+            left: -140px;
             top: -30px;
+            color: rgba(29, 29, 221, 0.89);
         }
 
-        #body #hr1 {
-            height: 4px;
-            width: 80px;
-            background-color: #ea7c00;
-            border: 0px;
+        #h2 {
             position: relative;
-            top: -50px;
-            /* margin-top: 0px; */
             margin-bottom: 0px;
-        }
+            color: blue;
+            left: -380px;
+            top: -100px;
+            font-size: 50px;
 
-        #body p {
-            width: 735px;
-            font-size: 18px;
-            margin-top: 0px;
-            /* word-spacing: 2px; */
-            text-align: center;
-            font-weight: 400;
-            position: relative;
-            top: -10px;
-        }
-
-        #body #g {
-            width: 170px;
-            padding: 12px 40px;
-            background-color: #ea7c00;
-            border: 0px;
-            border-radius: 50px;
-            letter-spacing: 1px;
-            font-weight: 500;
-            margin: 10px;
-            transition: 0.5s;
-            color: white;
-        }
-
-        #body #g:hover {
-            background-color: rgb(46, 44, 44);
-            color: #ea7c00;
-        }
-
-        #body::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.50);
-            z-index: 0;
-        }
-
-        #body * {
-            position: relative;
-            z-index: 1;
-        }
-
-        #about {
-            display: flex;
-            position: relative;
-            top: 50px;
-            width: 100%;
-            height: 700px;
-            box-sizing: border-box;
-            overflow: hidden;
-
-        }
-
-
-        #hr {
-            width: 120px;
-            height: 1px;
-            position: relative;
-            left: -430px;
-            top: -30px;
-            background-color: #ea7c00;
-
-        }
-
-        #ab {
-            font-size: 24px;
-            position: relative;
-            left: 100px;
-            font-size: 700;
-        }
-
-        #p1 {
-            position: relative;
-            top: -25px;
-            left: 101px;
-            color: #007aff;
-            opacity: 0.9;
-            font-size: 16px;
-            font-weight: 500;
         }
 
         #img {
-            width: 80%;
+            width: 250px;
+            height: 250px;
+            position: absolute;
+            right: 70px;
+            margin: 0px;
+            border-radius: 50%;
+        }
+
+
+
+        #skills {
+            width: 100%;
+            display: flex;
+            gap: 11.5rem;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
             height: 600px;
-            border-radius: 20px;
+            /* border: 1px solid; */
         }
 
-        #imgdiv {
-            width: 50%;
-            /* height: 200px; */
+
+
+        #html {
+            height: 300px;
+            width: 250px;
+            /* border: 2px solid blueviolet; */
             box-sizing: border-box;
-            position: relative;
-            padding-left: 90px;
-            /* left: 80px; */
-            /* overflow: hidden; */
-
-        }
-
-        #content {
-            width: 50%;
-            box-sizing: border-box;
-
-            left: 150px;
-            color: black;
-            display: flex;
-            flex-direction: column;
-            position: relative;
-            left: -50px;
-
-        }
-
-        #content h1 {
-            font-size: 3.5rem;
-
-        }
-
-        #content p {
-            font-size: 1.25rem;
-            font-weight: 300;
-            margin-top: -15px;
-        }
-
-        #fdiv {
-            height: 90px;
             color: white;
-            width: 150px;
-            background-color: #ea7c00;
-            position: absolute;
-            top: 30px;
-            left: 430px;
             display: flex;
-            align-items: center;
             justify-content: center;
+            align-items: center;
             flex-direction: column;
-            box-sizing: border-box;
-            border-top-left-radius: 15px;
-            border-bottom-left-radius: 15px;
-
-        }
-
-        #fdiv p {
-            margin-top: 0px;
-        }
-
-        #fdiv h1 {
-            margin-bottom: 0px;
-        }
-
-        #y {
-            height: 150px;
-            width: 150px;
-            background-color: white;
             border-radius: 15px;
-            position: absolute;
-            bottom: 100px;
-            left: 90px;
-            color: #ea7c00;
+            /* box-shadow: blueviolet 5px 10px 15px 10px; */
+        }
+
+
+
+
+        #js {
+            height: 300px;
+            width: 250px;
+            /* border: 2px solid blueviolet; */
+            box-sizing: border-box;
+            color: white;
             display: flex;
             justify-content: center;
             align-items: center;
             flex-direction: column;
-            box-shadow: rgb(0, 0, 0) 5px 5px 15px;
+            border-radius: 15px;
+            /* box-shadow: blueviolet 5px 10px 15px 10px; */
+
+        }
+
+        #python {
+            height: 200px;
+            width: 200px;
+            /* border: 2px solid blueviolet; */
+            color: white;
+        }
+
+        #himg {
+            height: 100px;
+            width: 100px;
+        }
+
+        #html p {
+            width: 70%;
+        }
+
+        #html h1 {
+            font-size: 25px;
+            position: relative;
+            left: -10px;
+        }
+
+        #js img {
+            height: 100px;
+            width: 100px
+        }
+
+        #js p {
+            width: 70%;
+        }
+
+        #python img {
+            height: 120px;
+            width: 100px;
+            /* padding:20px; */
+            padding-top: 10px;
+        }
+
+        #python p {
+            width: 70%;
+
+        }
+
+        #python {
+            height: 300px;
+            width: 250px;
+            /* border: 2px solid blueviolet; */
+            box-sizing: border-box;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border-radius: 15px;
+
         }
 
         a {
-            color: rgba(255, 255, 255, 0.735);
             text-decoration: none;
-
-        }
-
-        a:hover {
             color: white;
-            transition: 0.5s;
         }
 
-        #scrolldiv {
 
-            height: 400px;
 
+        #html:hover {
+            transition: 0.8s;
+            transform: translate(2.5px, -5px) scale(1.1, 1.1);
+            box-shadow: 0px 3px 20px 0px;
+
+        }
+
+        #js:hover {
+            transition: 0.8s;
+            transform: translate(2.5px, -5px) scale(1.1, 1.1);
+            box-shadow: 0px 0px 20px 10px;
+
+
+        }
+
+        #python:hover {
+            transition: 0.8s;
+            transform: translate(2.5px, -5px) scale(1.1, 1.1);
+
+            box-shadow: 0px 0px 20px 10px;
+
+
+        }
+
+        #Contact {
             display: flex;
-            gap: 10rem;
-            overflow-x: auto;
-            padding: 100px;
-            padding-top: 0px;
+            /* flex-direction: column; */
+            /* border: 1px solid blue; */
+            height: 100px;
+            width: 50%;
+            /* justify-content: center; */
+            align-items: center;
+            position: relative;
+            left: 20px;
             box-sizing: border-box;
+            color: white;
+            flex-direction: column;
         }
 
-        #scrolldiv::-webkit-scrollbar {
+        #sh1 {
+            position: relative;
+            top: 100px;
+            left: 100px;
+            font-size: 40px;
+            color: rgba(29, 29, 221, 0.89);
+            box-sizing: border-box;
+
+        }
+
+        #Contact h1 {
+            position: relative;
+            left: -200px;
+        }
+
+        #Contact i {
+            position: relative;
+            top: -39px;
+            left: 20px;
+        }
+
+        #Contact b {
+            position: relative;
+            left: -120px;
+        }
+
+        .bi-list {
             display: none;
         }
 
-        .scroll {
+        @media screen and (max-width: 768px) {
 
-            width: 300px;
-            height: 200px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            margin-top: 20px;
-            padding: 40px;
-            padding-right: 70px;
-            padding-left: 50px;
-            border-radius: 15px;
-            box-shadow: 0px 0px 10px 0px;
-            flex-shrink: 0px;
+            /* Navbar */
+            #main {
+                /* flex-direction: column; */
+                padding: 10px 0;
+
+            }
+
+            #main ul {
+                display: none;
+            }
+
+            #d1,
+            #d2,
+            #d3 {
+                width: 100%;
+                justify-content: center;
+            }
+
+            /* #ul {
+                flex-direction: column;
+                align-items: center;
+                padding: 0;
+            } */
+
+            /* .li {
+                padding: 10px;
+            } */
+
+            /* About section */
+            #d4 {
+                height: auto;
+                padding: 20px;
+                margin-top: 160px;
+            }
+
+            #h2 {
+                position: static;
+                font-size: 32px;
+                text-align: center;
+            }
+
+            #p {
+                width: 90%;
+                position: static;
+                text-align: center;
+                font-size: 16px;
+                margin-top: 10px;
+            }
+
+            #img {
+                position: static;
+                margin-top: 20px;
+                width: 180px;
+                height: 180px;
+            }
+
+            /* Skills heading */
+            #sh1 {
+                position: static;
+                text-align: center;
+                margin-top: 40px;
+            }
+
+            /* Skills section */
+            #skills {
+                flex-direction: column;
+                height: auto;
+                gap: 30px;
+                padding-bottom: 40px;
+            }
+
+            #html,
+            #js,
+            #python {
+                width: 85%;
+                height: auto;
+                padding: 20px 0;
+            }
+
+            /* Contact */
+            #Contact {
+                width: 100%;
+                left: 0;
+                align-items: center;
+                text-align: center;
+                margin-bottom: 40px;
+            }
+
+            #Contact h1 {
+                left: 0;
+            }
+
+            #Contact b {
+                left: 0;
+            }
+
+            #Contact i {
+                position: static;
+            }
+
+            #btn1 {
+                display: block;
+                background-color: rebeccapurple;
+            }
+
+            #check:checked~#ul10 {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100px;
+                background-color: lightgreen;
+                width: 100%;
+                list-style: none;
+                align-items: center;
+                justify-content: center;
+
+            }
+
+            #d3 {
+                width: 100%;
+            }
+
         }
 
-
-        .scroll p {
-            margin-top: 0px;
+        #ul10 {
+            display: none;
         }
 
-        .scroll:hover {
-            background-color: #ea7d00c7;
-            transition: 0.8s;
+        #check {
+            display: none;
+        }
+
+        .bi-list {
             color: white;
-            box-shadow: #ea7d00c7 0px 0px 10px 0px;
-            transform: scale(1, 1.02);
         }
     </style>
 </head>
 
 <body>
+
     <div id="main">
         <div id="d1">
-            <h1 id="h1">Strive<span>.</span></h1>
+            <h1 id="h1">Portfolio</h1>
         </div>
         <div id="d2">
             <ul id="ul">
-                <li class="li"><a href="#body">Home</a></li>
-                <li class="li"><a href="#about">About</a></li>
-                <li class="li"><a href="">Services</a></li>
-                <li class="li"><a href="">Portfolio</a></li>
-                <li class="li"><a href="">Pricing</a></li>
-
-                <li class="li"><a href="">Blog</a></li>
-
-                <li class="li" id="dp"><a href="">Dropdown</a><i class="bi bi-chevron-down"></i>
-                    <div id="drop">
-                        <ul>
-                            <li>Drop drown 1</li>
-                            <li>Deep down <i class="bi bi-chevron-down"></i></li>
-                            <li>Drop Drown 2</li>
-                            <li>Drop Drown 3</li>
-                            <li>Drop Drown 4</li>
-                            <li>Drop Drown 5</li>
-
-                        </ul>
-                    </div>
-                </li>
-
-                <li class="li"><a href="">Contact</a></li>
+                <li class="li"><a href="#main">Home</a></li>
+                <li class="li"><a href="#d4">About</a></li>
+                <li class="li"><a href="#skills">Skills</a></li>
+                <li class="li"><a href="#Contact">Contact</a></li>
             </ul>
         </div>
+
         <div id="d3">
-            <button id="btn1">Get Started</button>
+            <input type="checkbox" id="check">
+            <label for="check"><i class="bi bi-list"></i></label>
+            <ul id="ul10">
+                <li class="li"><a href="#main">Home</a></li>
+                <li class="li"><a href="#d4">About</a></li>
+                <li class="li"><a href="#skills">Skills</a></li>
+                <li class="li"><a href="#Contact">Contact</a></li>
+            </ul>
+
         </div>
+
     </div>
-    <div id="body">
-        <h1>Building Trust, Driving Growth</h1>
-        <hr id="hr1">
-        <p>Present your business with confidence using a clean, flexible, and fully responsive template that helps you
-            connect with clients, attract opportunities, and strengthen your brand identity.</p>
-        <button id="g">Get Started</button>
+    <div id="d4">
+        <h1 id="h2">Hi,I'm Maniteja</h1>
+        <p id="p">Iam a final-year student of diploma. I have a basic knowledge in several languages like
+            C,Java,Python,HTML,CSS,Java script,Android Development.
+            These skills have helped me to understand how to build web sites, app development, and solve problems
+            through code.
+            I really enjoy during learning the new concepts. My goal is to create real time projects which are
+            useful.
+        </p>
+        <img src="image2.jpeg" alt="" id="img">
+
     </div>
+    <h1 id="sh1">Skills</h1>
 
-    <h1 id="ab">About</h1>
-    <hr id="hr">
-    <p id="p1">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-    <div id="about">
-        <div id="imgdiv">
-            <img src="https://bootstrapmade.com/content/demo/Strive/assets/img/about/about-portrait-2.webp" alt=""
-                id="img">
-            <div id="fdiv">
-                <h1>345+</h1>
-                <p>PROJECTS</p>
-            </div>
-            <div id="y">
-                <h1>12</h1>
-                <p>Years of experience</p>
-            </div>
-
+    <div id="skills">
+        <div id="html">
+            <img src="https://th.bing.com/th/id/OIP.AnpqnxAQ9w_YaLjvtMQQzwHaHa?w=184&h=184&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3"
+                alt="" id="himg">
+            <h1>HTML & CSS</h1>
+            <p>I can build clean and responsive web pages using HTML and CSS.</p>
         </div>
-        <div id="content">
-            <h1 style="width: j;">Vestibulum Sagittis Lacinia Augue</h1>
-            <p>Nullam quis ante. Etiam sit amet orci eget eros faucibus tincidunt. Duis leo. Sed fringilla mauris sit
-                amet nibh. Donec sodales sagittis magna. Sed consequat, leo eget bibendum sodales</p>
-            <div style="display: flex; align-items: center; margin-bottom: 20px;">
-                <div><i class="bi bi-rocket-takeoff" style="font-size: 40px; padding-right: 20px; color: #df781f; "></i>
-                </div>
-                <div>
-                    <h4
-                        style="font-size: 1.25rem; margin: 0px; margin-bottom: 10px; font-weight: 700;margin-bottom: 20px;">
-                        Pellentesque
-                        Dapibus</h4>
-                    <p style="margin-bottom: 0px; color: #2c2b2bb3; font-size: 16px; width: 500px;">Aenean vulputate
-                        eleifend
-                        tellus. Aenean leo
-                        ligula, porttitor eu, consequat vitae, eleifend
-                        ac, enim.</p>
-                </div>
-
-            </div>
-            <div style="display: flex; align-items: center; margin-bottom: 20px;">
-                <div><i class="bi bi-globe" style="font-size: 40px; padding-right: 20px; color: #df781f; "></i>
-                </div>
-                <div>
-                    <h4
-                        style="font-size: 1.25rem; margin: 0px; margin-bottom: 10px; font-weight: 700;margin-bottom: 20px;">
-                        Suspendisse
-                        Pulvinar</h4>
-                    <p style="margin-bottom: 0px; color: #2c2b2bb3; font-size: 16px; width: 500px;">Maecenas tempus,
-                        tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem.</p>
-                </div>
-
-            </div>
-            <div style="display: flex; align-items: center;margin-bottom: 10px;">
-                <i class="bi bi-check-circle"
-                    style="font-size: 20px; margin: 0px;margin-right: 20px; color: #df781f; "></i>
-                <p style="margin-bottom: -10px; color: #2c2b2bb3; font-size: 16px; width: 500px; ">
-                    Phasellus viverra
-                    nulla ut metus varius laoreet quisque rutrum aenean.</p>
-            </div>
-            <div style="display: flex; align-items: center;margin-bottom: 25px;">
-                <i class="bi bi-check-circle"
-                    style="font-size: 20px; margin: 0px;margin-right: 20px; color: #df781f;"></i>
-                <p style="margin-bottom: -10px; color: #2c2b2bb3; font-size: 16px; width: 500px;">Etiam ultricies nisi
-                    vel augue curabitur ullamcorper ultricies nisi nam.</p>
-            </div>
-            <button
-                style="padding: 20px; width: 200px; background-color: #df781f; border: none;border-radius: 10px; font-size: 15px;color: white;letter-spacing: 2px;font-weight: 600; transition: 2s;margin-top: 15px;"><a
-                    href="#imgdiv" style="text-decoration: none; color: white;">LEARN
-                    MORE</a></button>
+        <div id="js">
+            <img src="data:image/webp;base64,UklGRowSAABXRUJQVlA4IIASAAAwvwCdASp7AfsAPp0+m0gloyKhKbst0LATiWMcH/gCjACGD/7Lj6aG1o8lvfc7/4TJdeGvo/6j1vf3L+3esZ0hfNR+zHqk9Cr1VH8p9V3ppsFA/yn4ve6/6D3y/A6ehinuS/ufv/5E/9zwx/OWjr8lP/PGM/5eOZ/75RrjT8s5/Pd0/7Xh2Kg6EzVH+SOUL1DuA8I+io1LNXGGnJJiAOZDSZveJyKMaWaD160bjZAKR+0CMRfgNIfsvEBaMFZ4K/zD54cfroHzKrH8tlytfHqwRInOZwqJsr88j+vpjCoqlSoIFHxrldyZjza4cejOV5TZiFbhrTltLWQYvMoO6FfSodYYOEnXxI5jONmZoGSsglUpmk1S8uYCQFlehSmNI0FV7atEYdU+ACnVkcj/aOrJzdUO1sk5WjVkK1yCIx3HIQhI6D8FjXa8U07hSTJ52J/RnRUZvQYwej5JxnJELjxGozZRpGNfe1rKgiqHAwMFofeUR6COeY4bKmri13NTGBfQergPFMGzxI83WldaVEHhoOSqr5wCCZzzZDSpYB/u+/50doRE04GNLnWudCqOlEeUe9l7hULpip4cLQPJl2Y6vruzmPIEA0X02sNhevEab3QQDhtaPEgeq14D0mNa+jB8+aEkQrdJ5H5h2lmCyK81++M+7kT2zv1Ei6s9/DIVmb/cu2Vfuf9KaH/ILaQuXMP+sC4BfUHl6DIKpx9/C9q66ppDPyattIZ0iSrrgqIbxc18Ed3yeeVokdgC+KYqAR92PKYRbdKWjNxKZYahf3eERQoQk1/VLXmcqOvzRROwPYESE1sVnnBHq78H+BAMn4SVHpL+xJLplbXjOEjxnMDcKNKWcMumUZqwHbuw+ybB28WzC6c2AnIB859p2yc2Y+Vd/Qa195OEGaSMy40N64xjuWnoE52rbzYMvswE7vuCeWhMPiIg0XtM0cnzG0ebF33YiZuiDYOSSN4HkQyiCjFrXLpIpCASfQaxBcl2+YYzSZYeq1zIRaq2Sf3M9HcYiph+dFta0KmTbltzOgGkkoENCkhcDlTLtc9xC6/ywpJ6SEsWub/6sUfl11JiWjcfxATCPvR/5TunQQQICJwFWvntnuqo+2PLKZ8+RdGGjGSmkD+RZmgzYmTQRGUjfPI5HTOdoV7yJs3J+Lvgh4rC47begMmSYeyaaSUfgeCWsWkbwTCKPECOG8jyIBqkrW0JBC8ENJUpkePgM+Ax9yuTEttDuSSDHZ7QhS4xkmk7j0mYXqWGxg3T9ckVQMWDT7SL6pQajz0x13loQhcdhZOqK/g66w9CqdcsWwYOynh2CNp7fZXHHQofCYOPpiSFLQethM6Rp8XATbHweiTvymowHwZuh22ZS3DlnCoG3srpnCGy9RygzliaURx7xf0OiDMfjr9JlqYU55O2eLu9aZswd1PCce1mMMNfWdv6fpXhykmfF5+zPAHNh7mSkfa7HB8iJ/In8dFn9Ja9OLMjYhJRO77GZC4sd5Wo4GxcpCPazskhqGT4zWj86W56diPVaLdX7weQaZ1KDPa4CWytwPNAz8zFZRA0Q/bAUg1p2ZR5558AN9VcnC0+msr/97Jw7pTQJOcfyAvj0GfEmhRktftz+LqgIv0Eu4s3TQ7ustQH86V+jssp9O6fFYPlsVCphaZms8cW0YCQD3xSm34x0i/EddL7+HiXdVsSPXfdiVxb/slinP/a5f4wcJf/63G3thaejalRkHlNfT9PdmAOZlNkcu83I9TuHfckdO/XwnSAja/5jUZXjs/CxBspVkxVYHp0BbQ9Tk57j8JM25PbT4dsAXraoAld4+42IqRd+aoSq1XyElbyCa+3nN75CYpHPs0jMJiqz06AsLqtCSRShU5EIy3vaBtsaVaw2u9fTR7URZpM6R6uQDbEgU3uN+fZEhx2MryDvPTvYcEcjo/E6hPJxQrr45Ch3eJTdlZTdppgPrz7TM+2MOh2v801o1KBjgNv756DPNoEOVOVtbTn7MeIVfBhZhwlbEZy9iHeRr8JxbOahSvdtEEsAJ/CLNN28q5+/CQ8AAD++faEMMTjpIZv5vijr38q5j73P9BMHKtmxbvTtINk38kd5LVUIXdBcp/Arq3mYGlA81LVYTDdXdC+bM4rxk44qXuEh5jHyMy33QJhxHTmPJApbIq+Hv5XQj1yn3RHeXR5lUTX1mjzbbIjm49bakdekp+5jf1YPsmv+f4g2lwEH7wqar9SFGzYoLT0FOh/b/UyVv7sDSIEKBej1UoPlmeTk107zfJicwmfY8zJqEjm/lLxzs0gq8lV9R2PImMs1y1OceUhL4WHIJ3gaWilvK1Z+vicHW6dbDg4cL7byAQqCYTdfLTqcwV4nxm7SftGgPE6bDgMuiu5Sm9T21ZlaIKtS3Cx54C79JRcrxPnV+9pg4zzNcx76JM/DNNsv5mbNUN+UzA3hdovRPLQSd6AX7gl4X9hVsODm5sERL1YR33wjF1f8pPqYa1uBTClZhZftlmvFSe06eYKd1az5gTimDVBSHPkWydNFQ8pl3UoCmy9g5GUkpdOsPlW0bSFuTpoDA2U7cXimVvT5wZvcMd0a8exQB39/AvFRXcjbhCXI85lx1rIncvvJk5zQJMNY6+QFztlBrT7EQUrmpoXaiGQy268dsnmbPzf4+M2YeIjXPyxyhP3eI9TQo7oXaNMc9Ef3EoKeEDpehHI4AbougJ6PN5zpX+4kvc7ReTySZRv20gtoIJ0IuSXWu7J56qg5A+8v2nH2+/Q2edvsUigUbpyC7Bl+Y9bLMy2xwuwiAZv3Ntzv4n7BxmtZn/r9SxV+BcV51+8BaudlLM50C8zP1L/eolkhSVd5HDNEVW0Jy1FXQhocbyEDK9HYMWDuzgZ+7O+sPeyfd2QtIKFTKRgeVvfzvhVcRVxKltRXIK43lSMPLyEUEnEZ3uJfJaOsyzNIhXESUtD9sLWaxFVSTQCdeUn6fYN/54wlIR12KjQmUuTon5QghMtFdu8LDvIVAVLNlFMBE8nu1iLj4y3qNRvrMDT4O5ZKvX+9JHeGLLE8C46syc3E6gv2lNsH6mTmiTS3P0Wu3rDkIi9M4QLGHuwHIrH2sRqnREQsxrecYNMWR+dh+il5HVCIdF2zUkdksAjp3WmlXy3rcRP+uJCAB9BhrkX+JJFbDZgLVhFYatamYklUI0rinS57wuS/Lgoh7XLercAIJBhxNRL+B/YYU213eEtxrgLHCZRyZMnFq0bkdFa/XSuKdczCIRgUMqtSiLDyC8nlZGItyEQ2D/xKpHC02qFOLfxStXc991JRa6B4Rhe3F41LcLIUeEQOERcuh6GRB1hv0xxY7cnVZuVGl9kYaF+1LXnRFSskJIShPtcSmmXlmqXFEAA3YI5i/UAy2yY5Ech5ZfTP+Um+UhasF0wFyfgvVEHnbRmG1gI0QGo67zUyPZNix3poFcpcQatUW6Js6DR1DR0qHQTYwjILoU/Anb5uawN/MxXyNC0l9OTYmFTD1aoWk5B31FIxfNGnSuQ19c8e1i5Va+eprsPXQnO+OOojCvGZo89gDRPJm0/qkEGG2P3TqKFrp+NvsWGJytibI6hyUoqgsuiuWg06IQnZX3gMDkssjow03oxbyhphckUcpakIQY3kuQbARUCCVrNXiMkyHcMkrU5aFxvJUXQGy8WdIWeBKd0Wvx2KWHWXE5kxyldMy14fsKt1jvpOLQADzWwLkL5mXqhWj3IGSV4H4IexIOh3yxEsFhxyN3+k0/lvfh2FV9VKisYIqUHO/iK4MJ8lDiD8pBOQH+g9LEGQtdSvKTpMgpSYKNrXlFiGnllAB9NIrWpT7DIZpEXeKOuO0/O4KCYSOKSxCIa09YihuJ4vsquHprOSmLIrl4fR+Qf0NIUVuSOE2yiqhVjfvMEHNOHWH+KByGGDYuYCjazhpeBRp4c6AmbjQpHHEaRSKKSr/T4lQyjL9+7IoQVJo0Oe9eRICjwvPhFody+RdugUReMBynGCvOED987jYy4IwkkaELz+kcCcgLAGIMkYPglNz4RxoK4/fmBlSRH0XTDrqNkoAbQnDAcaMW9rLJJwIjVM2G+X6/G76HeBx9nvPLU1fItsFdQIRalZmUmPNUrfnVj9sFcwe3HYbOi6g+hEkpyGtwIxTBhNAfSZ9tudiRSlLY2MdY67dEZLG6bC8FPkYnaKG/FT1zrLLFiHdTIMKPJ6O2dLlR9DpQqFyQ/PBi+ItcH5wHhAqlzpK0dDBApxPDCcM6mKz2ZdSSF+sYoTs5eNHmBJNAKyt6kmPlfrrJp3BUlJKRYDe6eetOkx0zoCso4bKOs1hDwp/TP2KBzJZU563N2T14iaWdwV0Ighp1KcDeF7+w8eiTppsFzKA89v7l5ul7oTYvG8f2fNqdWNjwD8nGv5goQ8P0sHGVM60PxOS6zSB2IQXdyYpFEIe4A5kuU4nsxoxQSRE+JXAQ4575L0E3bn4v4Fbb9eMo99E4GsHYNSLAXD4b2k9/nepCIKPwCniiwHwwjyTq826VSVYAerdhcyZkGZKMvggwOCcBHHZUCUuClOfaHpzILOVHR9wJY7cpMtThUIqlN+bhAgWYS6gyWA3JM/Vvb0Nzi2oVWraHpT+WMwFvYDuRdulQwK6C7Jz7w40pfsRL9pfMUAogdqn16gPs5b0JCJ4T5yNEsOk+99OccnCU+8dOK8vAH5RPBe/WVqd4C/IpnjgluCUaoRZU8fIDLbXQ7VY5sxuuT8opUZZVYkUJh+jP6k7bfT88Os9bi7vFhyazRx95kqbAriarYhBOSEgQVJrVPn10EDPcb6BVhcpFj9zE6XdkT2lDil74VwAn3E7ZJbWXeOcP4N4u0Oj/CZXGo93scchwtk1EllssFDb0KCRZXKj6Hun0CZPgipRfaiJ3OwxG7HQC/uQpAbCSirUs5iC1pQUg4+6TjiP7b6zTDwFPvVJMkGtldgfb1EHGb1aOMWRI2hBrvM3YJDzOSCxfvF4Ug5QYj/rVgyqIhSxcvusHGigpR7NMLltKJpaR/JNEeSf4u8KPhXbG75bViUSxlWaagnm3F3m3gNsqd55Zuwb2Jwbg+mi6Y+P+D1O6sJCeyMmKSMl/3LiVQgowhopylEitbGwJovlmDUXY+aA++uyNUYLqrRYp+XhAsqBKDTjA+Vkkc9OL8g0IuUVhUMc4JfOVRoRQioUauVRGgR7EmsS0C2n4LkwCvpmHPc03p+x6WUxzheGZ1zfW9OtjZrZT3Wu2yc+RO+xqKY1JoEw5KF19xL7H5TfdyK6npLZqg4zkhrEwfECO7/SHMSVW3igR134tuLprEZaTL75Uy3tt8HocCmzLggbMaKtp/hqInld5hom218XmMan6bbhFnW5KWGHJu4HpGUu85GEHHBTn2PMTMpnHGLv+tqtNadQk+KcG9y0WRo+8v8/WzvCZEE0hO55RHbSccpMuvThxq1lj8SpMWZMnyDTYMZmBv8JOlXA38R4SA2pZcpNalKhOVFUHE8jRXTUeQ9O0AHd/6pzNlV970km3dd1ST68FFcv9XQMFS48YP41U63MQesAJ/OCigi5Z3FXn2pbm4PMpXirP9CPwhR0TFyqo8F/Px7ah6q2QqqZA/MkNxMox7pZ9/AnXUpn1MbJVYS6I7m6zZ6xSl30oZ96udKzwmc08C9zmA7zDxmTDdbBtqtu6uOBOJvIgncwpoqvP/NIOIHJhlD/icQILKueM91iUb+PnlWwBkab98Kh/i4r/+EVZn0gNe6jLf5Dgz/3o027qOVwbgAudVp+boM4gRpIp0HdgBmopyOBufN19AEWOi7cgFH3xN7vO8JYZlkm36WSmYmfm3vK9DBrOYzUrs7TJopaINL+5wkbKY8zqlPsQs3NU9B0nsjLfeYWEJ+mQ+qRmFA6Z54wjA39T81EKHoJqH3a8Zpz6pmca7059T4zSd4ovMT2snCnNDw8PDCJ53cdNcqsIJqsNdfYGpi9DcC5H25CUfG3u5ujnNWRTf3QykJHpYFI8GSLwWbCvJSucThsvqvZtB+X323eMDZ088+L6OKERNDkQNLCienKw83glyFzD4qTU4OPAqVwA1XcxX8EqSa9+9KKugB1AJJsl64GTCvge62UjH6ZPukSwXC0rDSW4fEbdBC86zUfj+ZNLcnTPydR6XCGP3//lWJU88ubcOhloYD5bEXovao0xJ7kD0xdSAjI2TijWH49T3PeFFsOEObOOMPxN5dRdd3yXOhVjVyVtTj7voh/Ar2mD8yGQRSkZ4UJFAJQLdmTm2QxUw1bDjbmSV/VWc8qu5NUhJxpIXKg/Y7tFmFT4pCyg0tFAAAA=="
+                alt="">
+            <h1>Java script</h1>
+            <p>I have basic knowledge of JavaScript to add interactivity to websites.</p>
         </div>
+        <div id="python">
+            <img src="https://th.bing.com/th/id/OIP.jBcZ1zGElDbJtzTX1l6VWAHaFP?w=224&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3"
+                alt="">
+            <h1>Python</h1>
+            <p>I can write simple programs in Python for problem solving and learning.</p>
+        </div>
+
     </div>
-    </div>
-
-    <div id="scrolldiv">
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-        <div class="scroll">
-            <h2>Financial Strategy Development
-            </h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Cras vehicula magna eget lectus
-                varius, at finibus massa condimentum.</p>
-        </div>
-
+    <div id="Contact">
+        <h1>Contact</h1>
+        <b>Email:</b>&nbsp;&nbsp;
+        <i>manitejapalyam@gmail.com</i>
     </div>
 
 </body>
